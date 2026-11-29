@@ -4,28 +4,28 @@
 class Continuum < Formula
   desc "One daemon per machine that owns your terminals and coding agents; the runtime under Menagerie"
   homepage "https://github.com/NakliTechie/continuum"
-  version "0.1.0-alpha.3"
+  version "0.1.0-alpha.4"
   license "AGPL-3.0-or-later"
 
   on_macos do
     on_arm do
-      url "https://github.com/NakliTechie/continuum/releases/download/v0.1.0-alpha.3/continuum_0.1.0-alpha.3_darwin_arm64.tar.gz"
-      sha256 "1e74f1fb1a4d3f9153c8125de0c91923cf06e30153856502550c8c5d3bb6c75c"
+      url "https://github.com/NakliTechie/continuum/releases/download/v0.1.0-alpha.4/continuum_0.1.0-alpha.4_darwin_arm64.tar.gz"
+      sha256 "24711dc9130020846eb03d26593c9ac19ffeeab3c4d3d107807d95819cd7ce5a"
     end
     on_intel do
-      url "https://github.com/NakliTechie/continuum/releases/download/v0.1.0-alpha.3/continuum_0.1.0-alpha.3_darwin_amd64.tar.gz"
-      sha256 "960695e7433870bb446f8ddc87e5af83d56b48809052ddf259df457a78864d53"
+      url "https://github.com/NakliTechie/continuum/releases/download/v0.1.0-alpha.4/continuum_0.1.0-alpha.4_darwin_amd64.tar.gz"
+      sha256 "bc2bd691d43daa615125c46df8d14792cab0f1dda7d547da4ba13afc8301d42f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/NakliTechie/continuum/releases/download/v0.1.0-alpha.3/continuum_0.1.0-alpha.3_linux_arm64.tar.gz"
-      sha256 "059c13fba3f6ebe3b18814274617b9760087a71b87d87d2158045d58a2f98ee6"
+      url "https://github.com/NakliTechie/continuum/releases/download/v0.1.0-alpha.4/continuum_0.1.0-alpha.4_linux_arm64.tar.gz"
+      sha256 "a1eb6026afc3cc3668e3081a499cd1d8932af2a183638d882774cf1889c444b2"
     end
     on_intel do
-      url "https://github.com/NakliTechie/continuum/releases/download/v0.1.0-alpha.3/continuum_0.1.0-alpha.3_linux_amd64.tar.gz"
-      sha256 "22a9c1e093f58d084acd1641484b17376ec32dc195366c8c4682f91a445062e8"
+      url "https://github.com/NakliTechie/continuum/releases/download/v0.1.0-alpha.4/continuum_0.1.0-alpha.4_linux_amd64.tar.gz"
+      sha256 "1c9a6d1ad0b3398eab392a472cf378747760d811b2cb5567a90a9207f5aaef8a"
     end
   end
 
@@ -37,6 +37,6 @@ class Continuum < Formula
   end
 
   test do
-    assert_match "continuum 0.1.0-alpha.3", shell_output("#{bin}/continuum version")
+    assert_match "continuum 0.1.0-alpha.4", shell_output("#{bin}/continuum version")
   end
 end

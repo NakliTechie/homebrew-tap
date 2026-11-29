@@ -45,7 +45,7 @@ continuum serve                                   # foreground, prints the Menag
 continuum service install --listen 127.0.0.1:7878 # always-on (launchd / systemd --user)
 ```
 
-Prebuilt archive, no Go toolchain, fetched with curl so macOS never quarantines it. `continuum legacy serve` is the `menagerie-relay` entry point inside the same binary; the separate `menagerie-relay` formula still installs the standalone relay.
+Prebuilt archive, no Go toolchain, fetched with curl so macOS never quarantines it. From 0.1.0-alpha.4 the macOS binaries are also signed with a Developer ID and notarized by Apple. `continuum legacy serve` is the `menagerie-relay` entry point inside the same binary; the separate `menagerie-relay` formula still installs the standalone relay.
 
 ## Publishing from an app's release workflow
 
