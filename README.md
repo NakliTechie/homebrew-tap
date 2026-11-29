@@ -33,7 +33,7 @@ menagerie-relay init     # prints your registration token
 menagerie-relay serve    # leave this running
 ```
 
-Homebrew downloads the prebuilt binary (no Go toolchain), and because it fetches via curl the binary is never quarantined — it runs on macOS with no Gatekeeper prompt.
+Homebrew downloads the prebuilt binary (no Go toolchain), and because it fetches via curl the binary is never quarantined. From relay-v0.6.2 the macOS binaries are also signed with a Developer ID and notarized by Apple, so a direct download runs without an `xattr` step.
 
 ## continuum
 
