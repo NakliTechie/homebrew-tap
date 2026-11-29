@@ -4,17 +4,17 @@
 class DisktreeCli < Formula
   desc "Disktree without a window: scan to JSON, check and trash paths safely"
   homepage "https://github.com/NakliTechie/disktree"
-  version "0.10.2"
+  version "0.10.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/NakliTechie/disktree/releases/download/cli-v0.10.2/disktree-cli_0.10.2_darwin_arm64.tar.gz"
-      sha256 "8c8b81f2c5c2352c75693e96d881ae88999f7027963cf4503f70f2fb8a3bdbec"
+      url "https://github.com/NakliTechie/disktree/releases/download/cli-v0.10.3/disktree-cli_0.10.3_darwin_arm64.tar.gz"
+      sha256 "3e7128bee7b74d44f3e5c57618700cc8871d6b779a8987e231f550e0494389db"
     end
     on_intel do
-      url "https://github.com/NakliTechie/disktree/releases/download/cli-v0.10.2/disktree-cli_0.10.2_darwin_amd64.tar.gz"
-      sha256 "3f71d27564c23a305759d69855bcfc50ec8253cf11a2dec38930cd65fbbc5c8e"
+      url "https://github.com/NakliTechie/disktree/releases/download/cli-v0.10.3/disktree-cli_0.10.3_darwin_amd64.tar.gz"
+      sha256 "c2bbf120fb5aaaaa405032303faab9a022fda761b668cf10645fe73d17b943d1"
     end
   end
 

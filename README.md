@@ -84,4 +84,4 @@ Then in the app's release workflow, after the release exists:
 brew install naklitechie/tap/disktree-cli
 ```
 
-Prebuilt for macOS arm64 and Intel, ad-hoc signed. Linux: `cargo install --git https://github.com/NakliTechie/disktree disktree-cli`.
+Prebuilt for macOS arm64 and Intel, signed with a Developer ID and notarized by Apple from 0.10.3. Linux: `cargo install --git https://github.com/NakliTechie/disktree disktree-cli`.
