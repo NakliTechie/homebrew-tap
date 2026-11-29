@@ -17,23 +17,23 @@ class Ferrule < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/NakliTechie/ferrule/releases/download/v1.2.1/ferrule-darwin-arm64"
-      sha256 "6d94bcd0f7c8618adb166b62eb525bb2708ae436cb9096db7b2d920e95653acf"
+      url "https://github.com/NakliTechie/ferrule/releases/download/v1.3.0/ferrule-darwin-arm64"
+      sha256 "637a28c0237b9017d6b5b59151d2707774666eaa220364e2ab62b9b3ae94c2ef"
     end
     on_intel do
-      url "https://github.com/NakliTechie/ferrule/releases/download/v1.2.1/ferrule-darwin-amd64"
-      sha256 "ecd2e1881465c49e26048099c7c6b2eebe0a3bb8d21c9970136b2708da2ab494"
+      url "https://github.com/NakliTechie/ferrule/releases/download/v1.3.0/ferrule-darwin-amd64"
+      sha256 "c3ed64856a174c4ff61678b104b0989f492f716a0381adcc4bd8e853eece5947"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/NakliTechie/ferrule/releases/download/v1.2.1/ferrule-linux-arm64"
-      sha256 "8817cc4450b77bc92094ba4ae06116d64532cab87a97705c6ad1687d3f1af15d"
+      url "https://github.com/NakliTechie/ferrule/releases/download/v1.3.0/ferrule-linux-arm64"
+      sha256 "9a1e5757165dccd29ee377c300431ec0825813323e7c32657b34f70442957ea9"
     end
     on_intel do
-      url "https://github.com/NakliTechie/ferrule/releases/download/v1.2.1/ferrule-linux-amd64"
-      sha256 "99cdc0e3f08d2dc547e52650f02bed05c5bd957aaba5aed2037edc037863f9d1"
+      url "https://github.com/NakliTechie/ferrule/releases/download/v1.3.0/ferrule-linux-amd64"
+      sha256 "17a77c47522974d4ab448fd72c846b67e6abe9e98fdcd95e5bcf53c8da5ece76"
     end
   end
 

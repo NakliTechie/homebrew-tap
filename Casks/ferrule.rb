@@ -4,13 +4,13 @@
 # github.com/NakliTechie/ferrule from that release's SHA256SUMS — edit the template in
 # packaging/brew/, not this file.
 #
-# The bundle is Apple Silicon only (see the Makefile for why it is not universal). Its
-# executable carries the ad-hoc signature the Go linker gives every darwin/arm64 binary
-# and nothing more, so the postflight clears the download quarantine and the caveats say
-# so. The CLI on its own, and Intel Macs, are the formula of the same name.
+# The bundle is Apple Silicon only (see the Makefile for why it is not universal). From
+# v1.3.0 it is signed with a Developer ID, notarized by Apple and stapled, so it opens with
+# a double-click and needs no quarantine step. The CLI on its own, and Intel Macs, are the
+# formula of the same name.
 cask "ferrule" do
-  version "1.2.1"
-  sha256 "0134772f5069e0aa63522f25eb0a620b4ee37c1ba37aa7dd524d180d10a7fa8d"
+  version "1.3.0"
+  sha256 "601507d5cc45eb3fab9e8d6db6b97b447691e6794485999c1e46770c0f9a906a"
 
   url "https://github.com/NakliTechie/ferrule/releases/download/v#{version}/Ferrule-macos.zip"
   name "Ferrule"
@@ -27,15 +27,7 @@ cask "ferrule" do
 
   app "Ferrule.app"
 
-  postflight_steps do
-    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Ferrule.app"]
-  end
-
   caveats <<~EOS
-    Ferrule #{version} is not Apple-notarised; macOS cannot name the developer. If it
-    is still blocked, open it once with right-click → Open, or run:
-      xattr -dr com.apple.quarantine "#{appdir}/Ferrule.app"
-
     Ferrule.app starts the daemon and opens the panel at http://localhost:8899.
     For the `ferrule` command on its own: brew install naklitechie/tap/ferrule
     Keys live encrypted in ~/.config/ferrule; uninstalling the app does not remove them.
