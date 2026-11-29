@@ -10,7 +10,7 @@ Homebrew formulae and casks for [NakliTechie](https://github.com/NakliTechie) to
 brew install --cask naklitechie/tap/summon
 ```
 
-The 0.6.x build is ad-hoc signed (not yet Apple-notarized); the cask clears the download quarantine so it launches normally. Requires macOS Sonoma (14)+; on-device AI needs Apple Intelligence hardware (macOS 26+).
+From 0.9.5 Summon is signed with a Developer ID and notarized by Apple, so macOS opens it without the unidentified-developer block and the cask needs no quarantine workaround. Requires macOS Sonoma (14)+; on-device AI and voice input need macOS 26+ with Apple Intelligence. Upgrading from 0.9.4 or earlier changes the app's signature once: re-add Summon under System Settings › Privacy & Security › Accessibility.
 
 ## ferrule
 
