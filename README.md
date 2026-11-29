@@ -21,7 +21,7 @@ brew install --cask naklitechie/tap/ferrule   # Ferrule.app (Apple Silicon): sta
 brew install naklitechie/tap/ferrule          # the `ferrule` command (macOS arm64/Intel, Linux)
 ```
 
-The app is not notarised; the cask clears the download quarantine and says so. The formula is the prebuilt binary, fetched with curl so it is never quarantined. Both are rendered from the release's `SHA256SUMS` by `make brew` in the ferrule repo.
+From v1.3.0 the app is signed with a Developer ID and notarised by Apple, so it opens with a double-click and the cask needs no quarantine step. The formula is the prebuilt binary, signed and notarised too, and fetched with curl so it is never quarantined. Both are rendered from the release's `SHA256SUMS` by `make brew` in the ferrule repo.
 
 ## menagerie-relay
 
