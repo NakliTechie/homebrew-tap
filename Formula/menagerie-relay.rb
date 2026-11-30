@@ -5,28 +5,28 @@
 class MenagerieRelay < Formula
   desc "Relay for Menagerie, the browser-native console for fleets of coding agents"
   homepage "https://github.com/NakliTechie/menagerie"
-  version "0.6.3"
+  version "0.6.4"
   license "AGPL-3.0-or-later"
 
   on_macos do
     on_arm do
-      url "https://github.com/NakliTechie/menagerie/releases/download/relay-v0.6.3/menagerie-relay-darwin-arm64"
-      sha256 "d4dc77c033eab4770c712b3074c6499ff037c10c254cd99bade306ded4a55b2e"
+      url "https://github.com/NakliTechie/menagerie/releases/download/relay-v0.6.4/menagerie-relay-darwin-arm64"
+      sha256 "42cf73b529a60ed5c192dcc842ddeb79f6508f69b825d00a8dede35c8314b7df"
     end
     on_intel do
-      url "https://github.com/NakliTechie/menagerie/releases/download/relay-v0.6.3/menagerie-relay-darwin-amd64"
-      sha256 "3ac504564136df601bb2325207cc4b34320455a3e8d1b1dbcc9c6d1986fb7a82"
+      url "https://github.com/NakliTechie/menagerie/releases/download/relay-v0.6.4/menagerie-relay-darwin-amd64"
+      sha256 "0746eb4b2f52ddc124b7f4244fe019a91c3c16558fa8d032a5488a680bfa2818"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/NakliTechie/menagerie/releases/download/relay-v0.6.3/menagerie-relay-linux-arm64"
-      sha256 "15c199ebd0b15b7a704cce4b495d9daf3f7768617f91b977b9f2a7cb401ce007"
+      url "https://github.com/NakliTechie/menagerie/releases/download/relay-v0.6.4/menagerie-relay-linux-arm64"
+      sha256 "932f605ed3ac74c00b70cff1edb063ee2ade635c564c374af305e82d17bc5ad0"
     end
     on_intel do
-      url "https://github.com/NakliTechie/menagerie/releases/download/relay-v0.6.3/menagerie-relay-linux-amd64"
-      sha256 "e8a56aa98fa6c2de5f4704fbb0bbe3d5cca6574a9df06bcdf5d1d6c79a89cb1a"
+      url "https://github.com/NakliTechie/menagerie/releases/download/relay-v0.6.4/menagerie-relay-linux-amd64"
+      sha256 "d8e0e5ad24c9960f6c995f36ff675af90e0a08eb2cb3b0adc62c62f3f94f56e1"
     end
   end
 
